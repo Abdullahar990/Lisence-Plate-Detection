@@ -2,7 +2,7 @@
 
 Finds license plates in a video, follows each one with ByteTrack and reads it with Tesseract OCR. The final text of a plate is the most common of 100 readings.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/projects/license-plate
+**More:** https://m-abdullah-ab.vercel.app/projects/license-plate
 
 ## Run it
 
